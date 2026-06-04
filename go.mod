@@ -1,3 +1,3 @@
 module GitHub_Actions
 
-go 1.26.1
+go 1.22.0
